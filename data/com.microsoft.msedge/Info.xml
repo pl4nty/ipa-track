@@ -213,7 +213,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>158.4370.33</string>
+	<string>158.4370.45</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -278,7 +278,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>158.0.4370.33</string>
+	<string>158.0.4370.45</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
@@ -302,7 +302,7 @@
 	<key>GTMUserAgentID</key>
 	<string>Edge</string>
 	<key>GTMUserAgentVersion</key>
-	<string>158.0.4370.33</string>
+	<string>158.0.4370.45</string>
 	<key>IntuneMAMSettings</key>
 	<dict>
 		<key>ADALClientId</key>
@@ -406,7 +406,7 @@
 	<key>NSUserTrackingUsageDescription</key>
 	<string>IDS_IOS_EDGE_USER_TRACKING_USAGE_DESCRIPTION</string>
 	<key>SCMRevision</key>
-	<string>56b8f691820060b6e15f702165117f203442943f</string>
+	<string>b68f961247905cbca598f78f879145c09aacc1cf</string>
 	<key>SSOAuthURLScheme</key>
 	<string>x-msauth-microsoft-edge-https</string>
 	<key>UIApplicationDelegate</key>

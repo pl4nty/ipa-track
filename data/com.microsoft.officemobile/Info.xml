@@ -96,7 +96,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>2.116.2</string>
+	<string>2.117</string>
 	<key>CFBundleSignature</key>
 	<string>OFV2</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -135,7 +135,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>2.116.26111940</string>
+	<string>2.117.26112626</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
@@ -173,9 +173,6 @@
 	</array>
 	<key>InTuneMAMLSApplicationQueriesSchemes</key>
 	<array>
-		<string>dbapi-2</string>
-		<string>dbapi-5</string>
-		<string>dbapi-8-emm</string>
 		<string>excel</string>
 		<string>launch-excel</string>
 		<string>launch-officemobile</string>
@@ -244,10 +241,6 @@
 	<array>
 		<string>betteractiveshield</string>
 		<string>companyportal</string>
-		<string>copilotn</string>
-		<string>dbapi-2</string>
-		<string>dbapi-5</string>
-		<string>dbapi-8-emm</string>
 		<string>excel</string>
 		<string>http-intunemam</string>
 		<string>https-intunemam</string>
@@ -281,7 +274,6 @@
 		<string>opal</string>
 		<string>powerpoint</string>
 		<string>sapphirebing</string>
-		<string>sapphirecopilot</string>
 		<string>swiftkey</string>
 		<string>word</string>
 	</array>
@@ -352,7 +344,7 @@
 		<string>90</string>
 	</dict>
 	<key>OfficeLegacyVersion</key>
-	<string>2.116.1119.2</string>
+	<string>2.117.1126.0</string>
 	<key>OneAuthConfiguration</key>
 	<dict>
 		<key>OneAuthApplicationID</key>

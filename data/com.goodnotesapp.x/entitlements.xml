@@ -56,14 +56,8 @@
 		<string>CloudDocuments</string>
 		<string>CloudKit</string>
 	</array>
-	<key>keychain-access-groups</key>
-	<array>
-		<string>C88F57F4TJ.com.goodnotesapp.x</string>
-		<string>C88F57F4TJ.com.microsoft.adalcache</string>
-		<string>C88F57F4TJ.com.microsoft.identity.universalstorage</string>
-		<string>C88F57F4TJ.com.microsoft.intune.mam</string>
-		<string>C88F57F4TJ.com.goodnotesapp.x.intunemam</string>
-	</array>
+	<key>com.apple.developer.siri</key>
+	<true/>
 	<key>com.apple.developer.team-identifier</key>
 	<string>C88F57F4TJ</string>
 	<key>com.apple.developer.applesignin</key>
@@ -76,6 +70,14 @@
 	<true/>
 	<key>com.apple.developer.ubiquity-kvstore-identifier</key>
 	<string>5UAR78B6YU.com.goodnotesapp.x</string>
+	<key>keychain-access-groups</key>
+	<array>
+		<string>C88F57F4TJ.com.goodnotesapp.x</string>
+		<string>C88F57F4TJ.com.microsoft.adalcache</string>
+		<string>C88F57F4TJ.com.microsoft.identity.universalstorage</string>
+		<string>C88F57F4TJ.com.microsoft.intune.mam</string>
+		<string>C88F57F4TJ.com.goodnotesapp.x.intunemam</string>
+	</array>
 	<key>com.apple.security.application-groups</key>
 	<array>
 		<string>group.com.goodnotesapp.goodnotes</string>
