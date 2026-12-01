@@ -14,6 +14,7 @@
 	<array>
 		<string>webcredentials:proton.me</string>
 		<string>webcredentials:account.proton.me</string>
+		<string>applinks:account.proton.me</string>
 		<string>webcredentials:account.protonmail.com</string>
 	</array>
 	<key>com.apple.security.application-groups</key>

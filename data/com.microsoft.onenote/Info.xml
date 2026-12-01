@@ -584,7 +584,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>16.116.1</string>
+	<string>16.116.2</string>
 	<key>CFBundleSignature</key>
 	<string>MSON</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -615,25 +615,25 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>16116001.26111958</string>
+	<string>16116002.26112715</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>24A94232</string>
+	<string>24B8118</string>
 	<key>DTPlatformName</key>
 	<string>iphoneos</string>
 	<key>DTPlatformVersion</key>
-	<string>27.1</string>
+	<string>27.2</string>
 	<key>DTSDKBuild</key>
-	<string>24A94232</string>
+	<string>24B8118</string>
 	<key>DTSDKName</key>
-	<string>iphoneos27.1</string>
+	<string>iphoneos27.2</string>
 	<key>DTXcode</key>
-	<string>2710</string>
+	<string>2720</string>
 	<key>DTXcodeBuild</key>
-	<string>27A9275</string>
+	<string>27B52</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<true/>
 	<key>ITSEncryptionExportComplianceCode</key>
@@ -761,7 +761,7 @@
 	<key>MSOfeedbackPhoneAppID</key>
 	<string>248</string>
 	<key>MicrosoftExtendedBuildNumber</key>
-	<string>16.116.1/261119</string>
+	<string>16.116.2/261127</string>
 	<key>MinimumOSVersion</key>
 	<string>26.0</string>
 	<key>NSAppleMusicUsageDescription</key>
@@ -789,7 +789,7 @@
 		<string>com.microsoft.onenote.viewing-page</string>
 	</array>
 	<key>OfficeLegacyVersion</key>
-	<string>16.116.1119.1</string>
+	<string>16.116.1127.2</string>
 	<key>OneAuthConfiguration</key>
 	<dict>
 		<key>OneAuthApplicationID</key>
