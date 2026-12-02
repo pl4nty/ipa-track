@@ -75,7 +75,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>10.127.83</string>
+	<string>10.129.0</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -142,7 +142,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>10.127.83.1</string>
+	<string>10.129.0.2</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
@@ -228,10 +228,14 @@
 	<string>See the earth at your location.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>See the earth at your location.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>To use your voice in Ask Google Earth, allow Earth to use your microphone.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Save your Earth snapshot.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>To add photos to your Earth projects, allow Earth to access your photo library.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>To turn your voice into text in Ask Google Earth, allow speech recognition.</string>
 	<key>UIAppFonts</key>
 	<array>
 		<string>MaterialRobotoFontLoader.bundle/Roboto-Bold.ttf</string>

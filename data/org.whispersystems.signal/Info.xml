@@ -13,16 +13,16 @@
 	<key>BuildDetails</key>
 	<dict>
 		<key>DateTime</key>
-		<string>Tue Nov 24 23:04:56 UTC 2026</string>
+		<string>Tue Dec  1 21:56:56 UTC 2026</string>
 		<key>SignalCommit</key>
-		<string>c9f9493ec52c3d598650548c8dfa21d517b2fc95 Bump version to 8.38.1</string>
+		<string>6eb531d14fa2b86d06a6826cccff53caddf21c96 Feature flags for .production.</string>
 		<key>Timestamp</key>
-		<integer>1795561496</integer>
+		<integer>1796162216</integer>
 		<key>XCodeVersion</key>
-		<string>2700.2710</string>
+		<string>2700.2720</string>
 	</dict>
 	<key>BuildMachineOSBuild</key>
-	<string>26A434</string>
+	<string>26B131</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -179,7 +179,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>8.38.1</string>
+	<string>8.39.1</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -200,25 +200,25 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>2026</string>
+	<string>2043</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>24A94232</string>
+	<string>24B8118</string>
 	<key>DTPlatformName</key>
 	<string>iphoneos</string>
 	<key>DTPlatformVersion</key>
-	<string>27.1</string>
+	<string>27.2</string>
 	<key>DTSDKBuild</key>
-	<string>24A94232</string>
+	<string>24B8118</string>
 	<key>DTSDKName</key>
-	<string>iphoneos27.1</string>
+	<string>iphoneos27.2</string>
 	<key>DTXcode</key>
-	<string>2710</string>
+	<string>2720</string>
 	<key>DTXcodeBuild</key>
-	<string>27A9275</string>
+	<string>27B52</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>LOGS_EMAIL</key>

@@ -117,7 +117,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>4.39.23</string>
+	<string>4.41.28</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -147,7 +147,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>4.39.23.16</string>
+	<string>4.41.28.16</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
@@ -185,16 +185,10 @@
 		<string>googlechrome</string>
 		<string>googlephotos-la</string>
 		<string>googleassistant</string>
-		<string>comgoogleprimer</string>
-		<string>comgooglepublisherapp</string>
 		<string>deezer</string>
-		<string>googlemybusiness</string>
-		<string>googleshoppingex</string>
 		<string>iheartradio</string>
 		<string>instagram</string>
 		<string>pandorav2</string>
-		<string>photoscan</string>
-		<string>streetview</string>
 		<string>tunein</string>
 		<string>vnd.youtube.tv</string>
 		<string>googletasks</string>
