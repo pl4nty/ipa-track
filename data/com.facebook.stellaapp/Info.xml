@@ -35,7 +35,7 @@
 		<string>com.meta.mwa.deidentifiedemgupload.processingTask</string>
 	</array>
 	<key>CFBuildDate</key>
-	<string>2026-11-19T22:47:21</string>
+	<string>2026-12-03T19:32:30</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en_US</string>
 	<key>CFBundleDisplayName</key>
@@ -76,7 +76,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>300.0.0</string>
+	<string>302.0.0</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -92,9 +92,17 @@
 				<string>meta-ai</string>
 			</array>
 		</dict>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Muse Charm handoff capability</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>metaai-coop-handoff-v1</string>
+			</array>
+		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1119520998</string>
+	<string>1130649253</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTPlatformBuild</key>
@@ -112,23 +120,23 @@
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
 	<key>FBAppVersion</key>
-	<string>300.0.0.29.160</string>
+	<string>302.0.0.26.148</string>
 	<key>FBBuck2</key>
 	<true/>
 	<key>FBBuildBranchName</key>
 	<string>dev</string>
 	<key>FBBuildNumber</key>
-	<integer>1119520998</integer>
+	<integer>1130649253</integer>
 	<key>FBBuildRevision</key>
-	<string>28d37c2a81195253ac992e43c0ccca76a75e4172</string>
+	<string>c73352d575b4e2e9c6ffe01900db99dbfcdd9e68</string>
 	<key>FBBuildRevisionTime</key>
-	<string>1795127247.028800</string>
+	<string>1796324756.028800</string>
 	<key>FBBuildTime</key>
-	<integer>1795128441</integer>
+	<integer>1796326350</integer>
 	<key>FBKeychainAccessGroup</key>
 	<string>T84QZS65DQ.platformFamily</string>
 	<key>FBPlatformVersion</key>
-	<string>300.0.0</string>
+	<string>302.0.0</string>
 	<key>FacebookAppID</key>
 	<string>538293343755232</string>
 	<key>FacebookDisplayName</key>
@@ -150,7 +158,6 @@
 		<string>whatsapp-consumer</string>
 		<string>ihr</string>
 		<string>rbmaudible-v2</string>
-		<string>gcm-ciq</string>
 		<string>waze</string>
 		<string>comgooglemaps</string>
 		<string>amznmp3</string>
@@ -171,6 +178,7 @@
 		<string>viber</string>
 		<string>i8birdies</string>
 		<string>strava</string>
+		<string>gcm-ciq</string>
 		<string>http</string>
 		<string>https</string>
 	</array>
