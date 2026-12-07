@@ -11,7 +11,7 @@
 		<string>com.microsoft.office.bgtask.prefetch</string>
 	</array>
 	<key>BuildMachineOSBuild</key>
-	<string>25G76</string>
+	<string>26B123</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -249,7 +249,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>2.116.2</string>
+	<string>2.117</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -306,7 +306,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>2.116.26112715</string>
+	<string>2.117.26120441</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
@@ -345,25 +345,29 @@
 			</dict>
 		</array>
 	</dict>
+	<key>INAlternativeAppNames</key>
+	<array>
+		<dict>
+			<key>INAlternativeAppName</key>
+			<string>XL</string>
+		</dict>
+		<dict>
+			<key>INAlternativeAppName</key>
+			<string>MS Excel</string>
+		</dict>
+	</array>
 	<key>InTuneMAMLSApplicationQueriesSchemes</key>
 	<array>
-		<string>dbapi-2</string>
-		<string>dbapi-5</string>
-		<string>dbapi-8-emm</string>
 		<string>excel</string>
 		<string>launch-excel</string>
 		<string>launch-officemobile</string>
 		<string>launch-ppt</string>
 		<string>launch-word</string>
-		<string>lync</string>
 		<string>microsoft-edge</string>
-		<string>ms-delve</string>
 		<string>ms-excel</string>
-		<string>ms-invoicing</string>
 		<string>ms-onedrive</string>
 		<string>ms-outlook</string>
-		<string>ms-outlook-accepts-attachments</string>
-		<string>ms-outlook-shared</string>
+		<string>ms-officemobile</string>
 		<string>ms-powerpoint</string>
 		<string>ms-sfb</string>
 		<string>ms-sway</string>
@@ -415,47 +419,40 @@
 	</dict>
 	<key>LSApplicationQueriesSchemes</key>
 	<array>
+		<string>msauthv2</string>
+		<string>intunemam-mtd</string>
 		<string>betteractiveshield</string>
-		<string>companyportal</string>
-		<string>dbapi-2</string>
-		<string>dbapi-5</string>
-		<string>dbapi-8-emm</string>
-		<string>excel</string>
+		<string>lacoonsecurity</string>
+		<string>lookoutwork-ase</string>
 		<string>http-intunemam</string>
 		<string>https-intunemam</string>
-		<string>intunemam-mtd</string>
-		<string>lacoonsecurity</string>
+		<string>companyportal</string>
+		<string>microsoft-edge</string>
+		<string>ms-defender</string>
+		<string>ms-excel</string>
+		<string>ms-onedrive</string>
+		<string>ms-outlook</string>
+		<string>ms-officemobile</string>
+		<string>ms-powerpoint</string>
+		<string>ms-word</string>
+		<string>msteams</string>
+		<string>onenote</string>
+		<string>onenote-cmd</string>
+		<string>msauthv3</string>
+		<string>msauth</string>
+		<string>sapphirebing</string>
+		<string>sapphirecopilot</string>
+		<string>swiftkey</string>
+		<string>mspbi</string>
+		<string>ms-sfb</string>
+		<string>word</string>
+		<string>powerpoint</string>
+		<string>excel</string>
 		<string>launch-excel</string>
 		<string>launch-loop</string>
 		<string>launch-officemobile</string>
 		<string>launch-ppt</string>
 		<string>launch-word</string>
-		<string>lookoutwork-ase</string>
-		<string>lync</string>
-		<string>microsoft-edge</string>
-		<string>ms-defender</string>
-		<string>ms-delve</string>
-		<string>ms-excel</string>
-		<string>ms-invoicing</string>
-		<string>ms-onedrive</string>
-		<string>ms-outlook</string>
-		<string>ms-outlook-accepts-attachments</string>
-		<string>ms-outlook-shared</string>
-		<string>ms-powerpoint</string>
-		<string>ms-sfb</string>
-		<string>ms-word</string>
-		<string>msauth</string>
-		<string>msauthv2</string>
-		<string>msauthv3</string>
-		<string>mspbi</string>
-		<string>msteams</string>
-		<string>onenote</string>
-		<string>onenote-cmd</string>
-		<string>powerpoint</string>
-		<string>sapphirebing</string>
-		<string>sapphirecopilot</string>
-		<string>swiftkey</string>
-		<string>word</string>
 	</array>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
@@ -521,7 +518,7 @@
 		<string>16</string>
 	</dict>
 	<key>OfficeLegacyVersion</key>
-	<string>2.116.1127.2</string>
+	<string>2.117.1204.0</string>
 	<key>OneAuthConfiguration</key>
 	<dict>
 		<key>OneAuthApplicationID</key>

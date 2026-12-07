@@ -9,7 +9,7 @@
 		<string>com.microsoft.onenote.backgroundFetchTask</string>
 	</array>
 	<key>BuildMachineOSBuild</key>
-	<string>25G76</string>
+	<string>26B123</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -584,7 +584,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>16.116.2</string>
+	<string>16.117</string>
 	<key>CFBundleSignature</key>
 	<string>MSON</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -615,7 +615,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>16116002.26112715</string>
+	<string>16117000.26120441</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27B52</string>
 	<key>DTCompiler</key>
@@ -645,7 +645,6 @@
 		<string>launch-officemobile</string>
 		<string>launch-ppt</string>
 		<string>launch-word</string>
-		<string>lync</string>
 		<string>microsoft-edge</string>
 		<string>ms-delve</string>
 		<string>ms-excel</string>
@@ -654,6 +653,7 @@
 		<string>ms-outlook</string>
 		<string>ms-outlook-accepts-attachments</string>
 		<string>ms-outlook-shared</string>
+		<string>ms-officemobile</string>
 		<string>ms-powerpoint</string>
 		<string>ms-powerpoint-shared-container</string>
 		<string>ms-sfb</string>
@@ -706,47 +706,43 @@
 	</dict>
 	<key>LSApplicationQueriesSchemes</key>
 	<array>
-		<string>PencilByFiftyThree</string>
+		<string>msauthv2</string>
+		<string>intunemam-mtd</string>
 		<string>betteractiveshield</string>
-		<string>companyportal</string>
-		<string>excel</string>
+		<string>lacoonsecurity</string>
+		<string>lookoutwork-ase</string>
 		<string>http-intunemam</string>
 		<string>https-intunemam</string>
-		<string>intunemam-mtd</string>
-		<string>lacoonsecurity</string>
+		<string>companyportal</string>
+		<string>PencilByFiftyThree</string>
+		<string>microsoft-edge</string>
+		<string>ms-excel</string>
+		<string>ms-onedrive</string>
+		<string>ms-outlook</string>
+		<string>ms-officemobile</string>
+		<string>ms-powerpoint</string>
+		<string>ms-word</string>
+		<string>msauthv3</string>
+		<string>msauth</string>
+		<string>msteams</string>
+		<string>onenote</string>
+		<string>onenote-cmd</string>
+		<string>sapphirebing</string>
+		<string>sapphirecopilot</string>
+		<string>ms-excel-shared-container</string>
+		<string>ms-powerpoint-shared-container</string>
+		<string>ms-word-shared-container</string>
+		<string>swiftkey</string>
+		<string>mspbi</string>
+		<string>ms-sfb</string>
+		<string>word</string>
+		<string>excel</string>
+		<string>powerpoint</string>
 		<string>launch-excel</string>
 		<string>launch-loop</string>
 		<string>launch-officemobile</string>
 		<string>launch-ppt</string>
 		<string>launch-word</string>
-		<string>lookoutwork-ase</string>
-		<string>lync</string>
-		<string>microsoft-edge</string>
-		<string>ms-delve</string>
-		<string>ms-excel</string>
-		<string>ms-excel-shared-container</string>
-		<string>ms-onedrive</string>
-		<string>ms-outlook</string>
-		<string>ms-outlook-accepts-attachments</string>
-		<string>ms-outlook-shared</string>
-		<string>ms-powerpoint</string>
-		<string>ms-powerpoint-shared-container</string>
-		<string>ms-sfb</string>
-		<string>ms-visio-shared-container</string>
-		<string>ms-word</string>
-		<string>ms-word-shared-container</string>
-		<string>msauth</string>
-		<string>msauthv2</string>
-		<string>msauthv3</string>
-		<string>mspbi</string>
-		<string>msteams</string>
-		<string>onenote</string>
-		<string>onenote-cmd</string>
-		<string>powerpoint</string>
-		<string>sapphirebing</string>
-		<string>sapphirecopilot</string>
-		<string>swiftkey</string>
-		<string>word</string>
 	</array>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
@@ -761,7 +757,7 @@
 	<key>MSOfeedbackPhoneAppID</key>
 	<string>248</string>
 	<key>MicrosoftExtendedBuildNumber</key>
-	<string>16.116.2/261127</string>
+	<string>16.117/261204</string>
 	<key>MinimumOSVersion</key>
 	<string>26.0</string>
 	<key>NSAppleMusicUsageDescription</key>
@@ -789,7 +785,7 @@
 		<string>com.microsoft.onenote.viewing-page</string>
 	</array>
 	<key>OfficeLegacyVersion</key>
-	<string>16.116.1127.2</string>
+	<string>16.117.1204.0</string>
 	<key>OneAuthConfiguration</key>
 	<dict>
 		<key>OneAuthApplicationID</key>
