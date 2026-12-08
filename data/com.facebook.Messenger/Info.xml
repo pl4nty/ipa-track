@@ -21,7 +21,7 @@
 		<string>com.facebook.odvm.prefetch</string>
 	</array>
 	<key>CFBuildDate</key>
-	<string>2026-11-30T00:38:54</string>
+	<string>2026-12-07T20:08:24</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -212,7 +212,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>589.0.0</string>
+	<string>590.0.0</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -272,6 +272,12 @@
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>fb437626316973788</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.facebook.Messenger.share-extension</string>
 			</array>
 		</dict>
 		<dict>
@@ -386,6 +392,12 @@
 		<dict>
 			<key>CFBundleURLSchemes</key>
 			<array>
+				<string>com.facebook.Messenger.share-extension</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
 				<string>fb-messenger-share</string>
 			</array>
 		</dict>
@@ -425,9 +437,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1127256955</string>
+	<string>1133905736</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTPlatformBuild</key>
 	<string>24A94232</string>
 	<key>DTPlatformName</key>
@@ -443,23 +455,23 @@
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
 	<key>FBAppVersion</key>
-	<string>589.0.0.47.106</string>
+	<string>590.0.0.27.213</string>
 	<key>FBBuck2</key>
 	<true/>
 	<key>FBBuildBranchName</key>
 	<string>dev</string>
 	<key>FBBuildNumber</key>
-	<integer>1127256955</integer>
+	<integer>1133905736</integer>
 	<key>FBBuildRevision</key>
-	<string>673cc4b77ac36d579a3d26a7974a4e6ce9fbcc9d</string>
+	<string>6baecfe07a7209b868da346502f5bcb6cdece413</string>
 	<key>FBBuildRevisionTime</key>
-	<string>1795996076.028800</string>
+	<string>1796672560.028800</string>
 	<key>FBBuildTime</key>
-	<integer>1795999134</integer>
+	<integer>1796674104</integer>
 	<key>FBKeychainAccessGroup</key>
 	<string>T84QZS65DQ.platformFamily</string>
 	<key>FBPlatformVersion</key>
-	<string>589.0.0</string>
+	<string>590.0.0</string>
 	<key>FacebookAppID</key>
 	<string>437626316973788</string>
 	<key>ITSAppUsesNonExemptEncryption</key>

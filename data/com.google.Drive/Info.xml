@@ -227,7 +227,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>4.2646.41001</string>
+	<string>4.2649.31401</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -254,7 +254,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>4.2646.41001</string>
+	<string>4.2649.31401</string>
 	<key>CoreSpotlightContinuation</key>
 	<true/>
 	<key>DTAppStoreToolsBuild</key>
@@ -262,19 +262,19 @@
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>23E252</string>
+	<string>23F81a</string>
 	<key>DTPlatformName</key>
 	<string>iphoneos</string>
 	<key>DTPlatformVersion</key>
-	<string>26.4</string>
+	<string>26.5</string>
 	<key>DTSDKBuild</key>
-	<string>23E252</string>
+	<string>23F81a</string>
 	<key>DTSDKName</key>
-	<string>iphoneos26.4</string>
+	<string>iphoneos26.5</string>
 	<key>DTXcode</key>
-	<string>2641</string>
+	<string>2660</string>
 	<key>DTXcodeBuild</key>
-	<string>17E202</string>
+	<string>17F113</string>
 	<key>GoogleProductName</key>
 	<string>Drive</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
@@ -399,8 +399,6 @@
 		<string>processing</string>
 		<string>remote-notification</string>
 	</array>
-	<key>UIDesignRequiresCompatibility</key>
-	<false/>
 	<key>UIDeviceFamily</key>
 	<array>
 		<integer>1</integer>
