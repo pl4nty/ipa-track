@@ -18,7 +18,7 @@
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBuildDate</key>
-	<string>2026-12-01T02:11:14</string>
+	<string>2026-12-07T20:45:15</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -185,7 +185,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>589.0.0</string>
+	<string>590.0.0</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -239,9 +239,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1128161262</string>
+	<string>1133932202</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTPlatformBuild</key>
 	<string>24A94232</string>
 	<key>DTPlatformName</key>
@@ -257,25 +257,25 @@
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
 	<key>FBAppVersion</key>
-	<string>589.0.0.139.71</string>
+	<string>590.0.0.58.143</string>
 	<key>FBBuck2</key>
 	<true/>
 	<key>FBBuildBranchName</key>
 	<string>dev</string>
 	<key>FBBuildNumber</key>
-	<integer>1128161262</integer>
+	<integer>1133932202</integer>
 	<key>FBBuildRevision</key>
-	<string>94c580e15c74f98ad606cc1009c22f30356f1f40</string>
+	<string>6baecfe07a7209b868da346502f5bcb6cdece413</string>
 	<key>FBBuildRevisionTime</key>
-	<string>1796089980.028800</string>
+	<string>1796672560.028800</string>
 	<key>FBBuildTime</key>
-	<integer>1796091074</integer>
+	<integer>1796676315</integer>
 	<key>FBJSBundleRoot</key>
 	<string>EntryPoints/WildeBundle</string>
 	<key>FBKeychainAccessGroup</key>
 	<string>T84QZS65DQ.platformFamily</string>
 	<key>FBPlatformVersion</key>
-	<string>589.0.0</string>
+	<string>590.0.0</string>
 	<key>FacebookAppID</key>
 	<string>6628568379</string>
 	<key>FacebookAppID~ipad</key>
