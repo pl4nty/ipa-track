@@ -13,11 +13,11 @@
 	<key>BuildDetails</key>
 	<dict>
 		<key>DateTime</key>
-		<string>Tue Dec  1 21:56:56 UTC 2026</string>
+		<string>Wed Dec  9 19:32:50 UTC 2026</string>
 		<key>SignalCommit</key>
-		<string>6eb531d14fa2b86d06a6826cccff53caddf21c96 Feature flags for .production.</string>
+		<string>80209a6738b2cceba94869ed102c2c60a1f9143e Feature flags for .production.</string>
 		<key>Timestamp</key>
-		<integer>1796162216</integer>
+		<integer>1796844770</integer>
 		<key>XCodeVersion</key>
 		<string>2700.2720</string>
 	</dict>
@@ -179,7 +179,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>8.39.1</string>
+	<string>8.40</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -200,9 +200,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>2043</string>
+	<string>2057</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>

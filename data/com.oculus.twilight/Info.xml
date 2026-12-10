@@ -8,8 +8,10 @@
 	<array>
 		<string>com.facebook.bgfetch</string>
 	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
 	<key>CFBuildDate</key>
-	<string>2026-11-19T03:50:18</string>
+	<string>2026-12-07T18:37:12</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -50,7 +52,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>398.1</string>
+	<string>401.0</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -76,9 +78,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1118817584</string>
+	<string>1133834194</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTPlatformBuild</key>
 	<string>24A94232</string>
 	<key>DTPlatformName</key>
@@ -94,19 +96,19 @@
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
 	<key>FBAppVersion</key>
-	<string>398.1.0.42.226</string>
+	<string>401.0.0.31.251</string>
 	<key>FBBuck2</key>
 	<true/>
 	<key>FBBuildBranchName</key>
 	<string>dev</string>
 	<key>FBBuildNumber</key>
-	<integer>1118817584</integer>
+	<integer>1133834194</integer>
 	<key>FBBuildRevision</key>
-	<string>b4a01af2f69907d7e39f677a031726db3a3bb253</string>
+	<string>dc6cfaf0eedb1e3f6de8b16ff8472ec026421727</string>
 	<key>FBBuildRevisionTime</key>
-	<string>1795059270.028800</string>
+	<string>1796667467.028800</string>
 	<key>FBBuildTime</key>
-	<integer>1795060218</integer>
+	<integer>1796668632</integer>
 	<key>FBCWAppBugReportCategory</key>
 	<string>1945899645655301</string>
 	<key>FBCWAppName</key>
@@ -122,7 +124,7 @@
 	<key>FBKeychainAccessGroup</key>
 	<string>T84QZS65DQ.platformFamily</string>
 	<key>FBPlatformVersion</key>
-	<string>398.1</string>
+	<string>401.0</string>
 	<key>FBThisAppKeychainGroup</key>
 	<string>V9WTTPBFK9.com.oculus.twilight</string>
 	<key>FacebookAppID</key>

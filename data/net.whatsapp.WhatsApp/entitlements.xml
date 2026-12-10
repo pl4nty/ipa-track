@@ -13,9 +13,15 @@
 	<true/>
 	<key>application-identifier</key>
 	<string>UKFA9XBX6K.net.whatsapp.WhatsApp</string>
+	<key>com.apple.developer.in-app-payments</key>
+	<array>
+		<string>merchant.com.meta.whatsapp.caravan</string>
+	</array>
 	<key>com.apple.developer.upi-device-validation</key>
 	<true/>
 	<key>com.apple.developer.siri</key>
+	<true/>
+	<key>com.apple.developer.calling-app</key>
 	<true/>
 	<key>com.apple.developer.kernel.extended-virtual-addressing</key>
 	<true/>
@@ -46,8 +52,10 @@
 	<array>
 		<string>57T9237FN3.net.whatsapp.WhatsApp</string>
 	</array>
-	<key>com.apple.developer.messaging-app</key>
-	<true/>
+	<key>com.apple.CommCenter.fine-grained</key>
+	<array>
+		<string>public-cellular-plan</string>
+	</array>
 	<key>com.apple.developer.kernel.increased-memory-limit</key>
 	<true/>
 	<key>aps-environment</key>
@@ -71,7 +79,7 @@
 		<string>webcredentials:*.whatsapp.com</string>
 		<string>webcredentials:meta.iniciador.com.br</string>
 	</array>
-	<key>com.apple.developer.calling-app</key>
+	<key>com.apple.developer.messaging-app</key>
 	<true/>
 	<key>com.apple.developer.team-identifier</key>
 	<string>57T9237FN3</string>
