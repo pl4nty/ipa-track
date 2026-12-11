@@ -12,7 +12,7 @@
 		<string>com.microsoft.officemobile-dogfood.voicepipeline.*</string>
 	</array>
 	<key>BuildMachineOSBuild</key>
-	<string>25G76</string>
+	<string>26B123</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -96,7 +96,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>2.118</string>
+	<string>2.119</string>
 	<key>CFBundleSignature</key>
 	<string>OFV2</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -135,9 +135,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>2.118.26120234</string>
+	<string>2.119.26120935</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -178,15 +178,12 @@
 		<string>launch-officemobile</string>
 		<string>launch-ppt</string>
 		<string>launch-word</string>
-		<string>lync</string>
 		<string>microsoft-edge</string>
 		<string>ms-delve</string>
 		<string>ms-excel</string>
-		<string>ms-invoicing</string>
 		<string>ms-onedrive</string>
 		<string>ms-outlook</string>
-		<string>ms-outlook-accepts-attachments</string>
-		<string>ms-outlook-shared</string>
+		<string>ms-officemobile</string>
 		<string>ms-powerpoint</string>
 		<string>ms-sfb</string>
 		<string>ms-sway</string>
@@ -256,8 +253,7 @@
 		<string>ms-excel</string>
 		<string>ms-onedrive</string>
 		<string>ms-outlook</string>
-		<string>ms-outlook-accepts-attachments</string>
-		<string>ms-outlook-shared</string>
+		<string>ms-officemobile</string>
 		<string>ms-powerpoint</string>
 		<string>ms-word</string>
 		<string>msauth</string>
@@ -270,8 +266,6 @@
 		<string>powerpoint</string>
 		<string>sapphirebing</string>
 		<string>word</string>
-		<string>ms-invoicing</string>
-		<string>lync</string>
 		<string>ms-sfb</string>
 		<string>mspbi</string>
 		<string>swiftkey</string>
@@ -344,7 +338,7 @@
 		<string>90</string>
 	</dict>
 	<key>OfficeLegacyVersion</key>
-	<string>2.118.1202.0</string>
+	<string>2.119.1209.0</string>
 	<key>OneAuthConfiguration</key>
 	<dict>
 		<key>OneAuthApplicationID</key>

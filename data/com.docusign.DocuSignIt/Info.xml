@@ -5,7 +5,7 @@
 	<key>AppIdentifierPrefix</key>
 	<string>RR65JMWDP3.</string>
 	<key>BuildMachineOSBuild</key>
-	<string>25G241</string>
+	<string>26B123</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
@@ -377,7 +377,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>3.49.0</string>
+	<string>3.50.0</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -417,9 +417,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>930924</string>
+	<string>934425</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27A9275</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -449,7 +449,6 @@
 		<string>dbapi-2</string>
 		<string>cydia</string>
 		<string>undecimus</string>
-		<string>activator</string>
 		<string>filza</string>
 		<string>zbra</string>
 		<string>sileo</string>

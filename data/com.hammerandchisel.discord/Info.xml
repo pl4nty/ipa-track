@@ -306,7 +306,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>357.0</string>
+	<string>357.1</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -327,7 +327,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>125982</string>
+	<string>126959</string>
 	<key>DCDOnDemandFonts</key>
 	<array>
 		<string>8bit-400-normal.ttf</string>
@@ -377,7 +377,7 @@
 		<string>user_moved.mp3</string>
 	</array>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -484,7 +484,7 @@
 	<key>RELEASE_CHANNEL</key>
 	<string>ptb</string>
 	<key>SENTRY_RELEASE</key>
-	<string>discord_ios@357.0.125982+125982</string>
+	<string>discord_ios@357.1.126959+126959</string>
 	<key>UIAppFonts</key>
 	<array>
 		<string>abcgintodiscordnord-700-bold.ttf</string>
