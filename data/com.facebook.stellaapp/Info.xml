@@ -35,7 +35,7 @@
 		<string>com.meta.mwa.deidentifiedemgupload.processingTask</string>
 	</array>
 	<key>CFBuildDate</key>
-	<string>2026-12-03T19:32:30</string>
+	<string>2026-12-11T05:10:13</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en_US</string>
 	<key>CFBundleDisplayName</key>
@@ -76,7 +76,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>302.0.0</string>
+	<string>303.0.0</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -102,9 +102,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1130649253</string>
+	<string>1137003961</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTPlatformBuild</key>
 	<string>24A94232</string>
 	<key>DTPlatformName</key>
@@ -120,23 +120,23 @@
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
 	<key>FBAppVersion</key>
-	<string>302.0.0.26.148</string>
+	<string>303.0.0.25.135</string>
 	<key>FBBuck2</key>
 	<true/>
 	<key>FBBuildBranchName</key>
 	<string>dev</string>
 	<key>FBBuildNumber</key>
-	<integer>1130649253</integer>
+	<integer>1137003961</integer>
 	<key>FBBuildRevision</key>
-	<string>c73352d575b4e2e9c6ffe01900db99dbfcdd9e68</string>
+	<string>5c84caceee54455dd1bf7b2c9f14bc2e0dda1e0a</string>
 	<key>FBBuildRevisionTime</key>
-	<string>1796324756.028800</string>
+	<string>1796964250.028800</string>
 	<key>FBBuildTime</key>
-	<integer>1796326350</integer>
+	<integer>1796965813</integer>
 	<key>FBKeychainAccessGroup</key>
 	<string>T84QZS65DQ.platformFamily</string>
 	<key>FBPlatformVersion</key>
-	<string>302.0.0</string>
+	<string>303.0.0</string>
 	<key>FacebookAppID</key>
 	<string>538293343755232</string>
 	<key>FacebookDisplayName</key>
