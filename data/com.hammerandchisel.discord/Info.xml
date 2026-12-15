@@ -306,7 +306,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>357.1</string>
+	<string>358.0</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -327,7 +327,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>126959</string>
+	<string>127177</string>
 	<key>DCDOnDemandFonts</key>
 	<array>
 		<string>8bit-400-normal.ttf</string>
@@ -404,22 +404,11 @@
 		<string>discord-dev</string>
 		<string>discord-main</string>
 		<string>discord-prod</string>
-		<string>at</string>
-		<string>com.epicgames.fortnite</string>
-		<string>discordconnect</string>
 		<string>fb</string>
 		<string>fb-messenger</string>
-		<string>genshin</string>
-		<string>googlechrome</string>
-		<string>googlechrome-x-callback</string>
 		<string>googlegmail</string>
 		<string>instagram</string>
-		<string>itms-apps</string>
 		<string>line</string>
-		<string>minecraft</string>
-		<string>org-appextension-feature-password-management</string>
-		<string>photos-redirect</string>
-		<string>spotify</string>
 		<string>snapchat</string>
 		<string>tiktok</string>
 		<string>twitch</string>
@@ -429,14 +418,17 @@
 		<string>youtube</string>
 		<string>xbox</string>
 		<string>roblox</string>
+		<string>minecraft</string>
+		<string>com.epicgames.fortnite</string>
+		<string>genshin</string>
+		<string>freefire</string>
+		<string>clashroyale</string>
 		<string>igame1320</string>
 		<string>codm</string>
 		<string>clashofclans</string>
 		<string>mobilelegends</string>
-		<string>freefire</string>
 		<string>pokemongo</string>
 		<string>pokemontcgp</string>
-		<string>clashroyale</string>
 		<string>amongus</string>
 		<string>monopolygo</string>
 		<string>brawlstars</string>
@@ -484,7 +476,7 @@
 	<key>RELEASE_CHANNEL</key>
 	<string>ptb</string>
 	<key>SENTRY_RELEASE</key>
-	<string>discord_ios@357.1.126959+126959</string>
+	<string>discord_ios@358.0.127177+127177</string>
 	<key>UIAppFonts</key>
 	<array>
 		<string>abcgintodiscordnord-700-bold.ttf</string>

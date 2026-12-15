@@ -94,7 +94,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>2026.24.2</string>
+	<string>2026.25</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -129,9 +129,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>20261202.160015</string>
+	<string>20261208.021808</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -184,7 +184,7 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>MinimumOSVersion</key>
-	<string>18.6</string>
+	<string>26.5</string>
 	<key>NSAccentColorName</key>
 	<string>AccentColor</string>
 	<key>NSAppTransportSecurity</key>

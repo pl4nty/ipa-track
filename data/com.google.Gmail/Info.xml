@@ -116,7 +116,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>6.0.261130</string>
+	<string>6.0.261207</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -129,7 +129,6 @@
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>googlegmail</string>
-				<string>googlegmail-x-callback</string>
 				<string>com.google.sso.532713016892-ev29m8tv9gejefcvvv1o3coj5bhkc1ar</string>
 				<string>mailto</string>
 				<string>classicmigration</string>
@@ -139,9 +138,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>6.0.261130.1809808</string>
+	<string>6.0.261207.1809912</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -159,7 +158,7 @@
 	<key>DTXcodeBuild</key>
 	<string>27A266a</string>
 	<key>DynamiteVersion</key>
-	<string>0.696.1036783095</string>
+	<string>0.698.1039399344</string>
 	<key>FirebaseDeepLinkPasteboardRetrievalEnabled</key>
 	<false/>
 	<key>ITSAppUsesNonExemptEncryption</key>

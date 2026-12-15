@@ -2,6 +2,10 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>APMPlusAID</key>
+	<string>1002444</string>
+	<key>APMPlusToken</key>
+	<string>7dd6046eb6f94f88a97916482543eb1e</string>
 	<key>AWS</key>
 	<dict>
 		<key>CredentialsProvider</key>
@@ -220,7 +224,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>7.1.40</string>
+	<string>7.2.0</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -287,9 +291,29 @@
 				<string>msauth.com.goodnotesapp.x-intunemam</string>
 			</array>
 		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>goodsystems-oidc</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.goodnotes.newgoodnotes</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>newgoodnotes-open</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>goodnotesnew</string>
+			</array>
+		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>4023303.21555056</string>
+	<string>4045631.108891948</string>
 	<key>CKSharingSupported</key>
 	<true/>
 	<key>CLASSROOM_PUBLISHERS_HOST</key>
@@ -301,7 +325,7 @@
 	<key>CSAN_PUBLISHERS_HOST</key>
 	<string>publisher.csan.goodnotes.com</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -318,6 +342,8 @@
 	<string>2710</string>
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
+	<key>DouyinOpenSDKClientKey</key>
+	<string>awq5lwp4kzz2lwq1</string>
 	<key>ENABLE_ON_DEMAND_RESOURCES</key>
 	<string>YES</string>
 	<key>FacebookAppID</key>
@@ -328,6 +354,26 @@
 	<string>Goodnotes</string>
 	<key>FirebaseAutomaticScreenReportingEnabled</key>
 	<false/>
+	<key>GITHUB_RUN_NUMBER</key>
+	<string>$(GITHUB_RUN_NUMBER)</string>
+	<key>GoodSystemsBugsnagApiKey</key>
+	<string>00034f743e923d9e45f425220d7dbf05</string>
+	<key>GoodSystemsEnvironment</key>
+	<string>production</string>
+	<key>GoodSystemsIngestToken</key>
+	<string>c33958c4d1d550ca56cab0f6693ab0f14322a6c1c2e6614f849d61f06e0d7bf0</string>
+	<key>GoodnotesAPIBaseURL</key>
+	<string>https://www.goodnotes-app.cn/api</string>
+	<key>GoodnotesCentrifugoWsURL</key>
+	<string>wss://www.goodnotes-app.cn/ws</string>
+	<key>GoodnotesFlavor</key>
+	<string>production</string>
+	<key>GoodnotesReleaseFlavor</key>
+	<string>default</string>
+	<key>HOT_UPDATER_BUILD_TIMESTAMP</key>
+	<string>$(HOT_UPDATER_BUILD_TIMESTAMP)</string>
+	<key>HOT_UPDATER_CHANNEL</key>
+	<string>production</string>
 	<key>HW_DATA_COLLECTION_PROD_KEY</key>
 	<string>mAUfwi8soItRxE2Vo598XdvxE7WSGIe/hcejnrIV</string>
 	<key>HW_DATA_COLLECTION_STAGING_KEY</key>
@@ -406,6 +452,8 @@
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>
 		<true/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
 	</dict>
 	<key>NSBonjourServices</key>
 	<array>
@@ -455,12 +503,12 @@
 	<string>Enable to track user activity across other companies, apps and websites.</string>
 	<key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
 	<true/>
+	<key>RCTNewArchEnabled</key>
+	<true/>
 	<key>SHARE_LINK_HOST</key>
 	<string>web.goodnotes.com</string>
 	<key>UIAppFonts</key>
-	<array>
-		<string>GoodNotesIcons.otf</string>
-	</array>
+	<array/>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
@@ -533,6 +581,8 @@
 	</array>
 	<key>UISupportsDocumentBrowser</key>
 	<false/>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<true/>
 	<key>USE_AANT_API_SERVER</key>
 	<string>NO</string>
 	<key>UTExportedTypeDeclarations</key>
@@ -965,10 +1015,12 @@
 	</array>
 	<key>VPP_PARTNER_LICENSE_KEY</key>
 	<string>XunrS238xSJ284Lsj320aS21s</string>
+	<key>WechatAppID</key>
+	<string>wxb8cf2934ee79601a</string>
 	<key>bugsnag</key>
 	<dict>
 		<key>appVersion</key>
-		<string>7.1.40
+		<string>7.2.0
 </string>
 	</dict>
 </dict>

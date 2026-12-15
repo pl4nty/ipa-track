@@ -7,7 +7,7 @@
 		<string>com.microsoft.identity-broker.operation.refresh</string>
 	</array>
 	<key>BuildMachineOSBuild</key>
-	<string>24G830</string>
+	<string>24H241</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleDisplayName</key>
@@ -48,7 +48,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>6.8.58</string>
+	<string>6.8.59</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSpokenName</key>
@@ -82,9 +82,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>10</string>
+	<string>4</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -111,9 +111,23 @@
 		<true/>
 		<key>ADALRedirectUri</key>
 		<string>msauth.com.microsoft.azureauthenticator://auth</string>
+		<key>AlwaysEnableSwiftUI</key>
+		<true/>
+		<key>AppGroupIdentifiers</key>
+		<array>
+			<string>group.com.microsoft.azureauthenticator.brooklyn</string>
+			<string>group.com.microsoft.azureauthenticator.shared</string>
+			<string>group.com.microsoft.shared</string>
+		</array>
+		<key>ContainingAppBundleId</key>
+		<string>com.microsoft.azureauthenticator</string>
 		<key>DisableAutoEnroll</key>
-		<string>YES</string>
+		<true/>
+		<key>HooksAlwaysEnabled</key>
+		<true/>
 		<key>MultiIdentity</key>
+		<true/>
+		<key>MultiManagedIdentities</key>
 		<true/>
 		<key>RemoveAccountDisabled</key>
 		<true/>

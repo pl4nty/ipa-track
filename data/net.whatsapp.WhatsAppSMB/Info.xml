@@ -388,7 +388,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>26.48.76</string>
+	<string>26.49.74</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -412,7 +412,7 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1135851444</string>
+	<string>1137757463</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27C47</string>
 	<key>DTPlatformBuild</key>
@@ -430,11 +430,11 @@
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
 	<key>FBAppVersion</key>
-	<string>2.26.48.76</string>
+	<string>2.26.49.74</string>
 	<key>FBBuck2</key>
 	<true/>
 	<key>FBBuildNumber</key>
-	<string>1135851444</string>
+	<string>1137757463</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>LSApplicationQueriesSchemes</key>
@@ -480,7 +480,6 @@
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_wa-fpm-i2i-transfer._tcp</string>
-		<string>_wa-thunderstorm._tcp</string>
 	</array>
 	<key>NSCalendarsUsageDescription</key>
 	<string>‎This lets you create events on your calendar.</string>
@@ -493,7 +492,7 @@
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>‎This will let you use WhatsApp to place and receive calls through devices that are on the same Wi-Fi or local access networks.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>‎If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place.</string>
+	<string>‎"Always" keeps your live location updated while WhatsApp Business is closed, and helps save battery as you share. "While Using the App" still updates it when WhatsApp Business is open.</string>
 	<key>NSLocationAlwaysUsageDescription</key>
 	<string>‎If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. This also lets you send your current location or a nearby place.</string>
 	<key>NSLocationTemporaryUsageDescriptionDictionary</key>
