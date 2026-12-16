@@ -117,7 +117,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>4.42.27</string>
+	<string>4.43.26</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -147,25 +147,25 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>4.42.27.16</string>
+	<string>4.43.26.16</string>
 	<key>DTAppStoreToolsBuild</key>
 	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>23E252</string>
+	<string>23F81a</string>
 	<key>DTPlatformName</key>
 	<string>iphoneos</string>
 	<key>DTPlatformVersion</key>
-	<string>26.4</string>
+	<string>26.5</string>
 	<key>DTSDKBuild</key>
-	<string>23E252</string>
+	<string>23F81a</string>
 	<key>DTSDKName</key>
-	<string>iphoneos26.4</string>
+	<string>iphoneos26.5</string>
 	<key>DTXcode</key>
-	<string>2641</string>
+	<string>2660</string>
 	<key>DTXcodeBuild</key>
-	<string>17E202</string>
+	<string>17F113</string>
 	<key>GIDClientID</key>
 	<string></string>
 	<key>GIDTeamID</key>
@@ -191,7 +191,6 @@
 		<string>pandorav2</string>
 		<string>tunein</string>
 		<string>vnd.youtube.tv</string>
-		<string>googletasks</string>
 		<string>hue2</string>
 		<string>nestmobile</string>
 		<string>sonos</string>
@@ -216,7 +215,6 @@
 		<string>wx6f68a0e1253cd6e3</string>
 		<string>ecobee</string>
 		<string>ghpsampleapp</string>
-		<string>com.google.duo</string>
 		<string>slingtv</string>
 		<string>com.google.fit</string>
 	</array>

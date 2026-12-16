@@ -82,7 +82,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>8.12.48</string>
+	<string>8.12.50</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>iPhoneOS</string>
@@ -123,9 +123,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>81248025</string>
+	<string>81250020</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -142,16 +142,25 @@
 	<string>2710</string>
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
+	<key>INAlternativeAppNames</key>
+	<array>
+		<dict>
+			<key>INAlternativeAppName</key>
+			<string>One Password</string>
+		</dict>
+		<dict>
+			<key>INAlternativeAppName</key>
+			<string>1 Password</string>
+			<key>INAlternativeAppNamePronunciationHint</key>
+			<string>one password</string>
+		</dict>
+	</array>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<true/>
 	<key>ITSEncryptionExportComplianceCode</key>
 	<string>e44848c1-51b7-48da-9778-911d6889c20c</string>
 	<key>LSApplicationCategoryType</key>
 	<string></string>
-	<key>LSApplicationQueriesSchemes</key>
-	<array>
-		<string>grokbot</string>
-	</array>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>MinimumOSVersion</key>
@@ -175,7 +184,7 @@
 	<key>OPBuildChannel</key>
 	<string>stable</string>
 	<key>OPBundleVersionFull</key>
-	<string>8.12.48</string>
+	<string>8.12.50</string>
 	<key>SFSafariCorrespondingMacOSAppBundleIdentifier</key>
 	<string>com.1password.safari</string>
 	<key>UIApplicationSceneManifest</key>
