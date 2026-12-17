@@ -5,7 +5,7 @@
 	<key>ApplicationIdentifier</key>
 	<string>T84QZS65DQ.com.facebook.PageAdminApp</string>
 	<key>CFBuildDate</key>
-	<string>2026-12-07T07:24:22</string>
+	<string>2026-12-14T20:39:54</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleDisplayName</key>
@@ -46,7 +46,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>518.0</string>
+	<string>519.0</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -91,9 +91,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1133470714</string>
+	<string>1139617341</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTPlatformBuild</key>
 	<string>24A94232</string>
 	<key>DTPlatformName</key>
@@ -109,19 +109,19 @@
 	<key>DTXcodeBuild</key>
 	<string>27A9275</string>
 	<key>FBAppVersion</key>
-	<string>518.0.0.25.212</string>
+	<string>519.0.0.34.101</string>
 	<key>FBBuck2</key>
 	<true/>
 	<key>FBBuildBranchName</key>
 	<string>dev</string>
 	<key>FBBuildNumber</key>
-	<integer>1133470714</integer>
+	<integer>1139617341</integer>
 	<key>FBBuildRevision</key>
-	<string>344dae7e7bcef3035b302fc8c2dd60fc7538dfc8</string>
+	<string>ab54fbe483a4e3bdb8565ab93cc4bee7f028480c</string>
 	<key>FBBuildRevisionTime</key>
-	<string>1796626690.028800</string>
+	<string>1797278691.028800</string>
 	<key>FBBuildTime</key>
-	<integer>1796628262</integer>
+	<integer>1797280794</integer>
 	<key>FBColorPalette</key>
 	<string>PMAStandardColorPalette</string>
 	<key>FBDisableAutoRegisterForPush</key>
@@ -133,7 +133,7 @@
 	<key>FBPhotoActionSheetHideSendAsMessageOption</key>
 	<true/>
 	<key>FBPlatformVersion</key>
-	<string>518.0</string>
+	<string>519.0</string>
 	<key>FacebookAdvertiserIDCollectionEnabled</key>
 	<false/>
 	<key>FacebookAppID</key>

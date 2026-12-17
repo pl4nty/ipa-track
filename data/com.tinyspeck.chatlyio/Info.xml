@@ -84,7 +84,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>26.12.10</string>
+	<string>26.12.30</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSpokenName</key>
@@ -115,11 +115,11 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>465001</string>
+	<string>465782</string>
 	<key>CoreSpotlightContinuation</key>
 	<true/>
 	<key>DTAppStoreToolsBuild</key>
-	<string>27B52</string>
+	<string>27C47</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -152,9 +152,9 @@
 		<string>facetime</string>
 		<string>fb-messenger</string>
 		<string>googlechrome</string>
-		<string>googlechromes</string>
 		<string>googledrive</string>
 		<string>googlegmail</string>
+		<string>island</string>
 		<string>lsc</string>
 		<string>mailto</string>
 		<string>message</string>
@@ -164,9 +164,9 @@
 		<string>microsoft-edge-https</string>
 		<string>ms-outlook</string>
 		<string>ophttp</string>
-		<string>org-appextension-feature-password-management</string>
 		<string>otpauth</string>
 		<string>salesforce1</string>
+		<string>googlechromes</string>
 		<string>slackbeta</string>
 		<string>skype</string>
 		<string>sms</string>
